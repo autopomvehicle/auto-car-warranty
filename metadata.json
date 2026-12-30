@@ -1,0 +1,6 @@
+{
+  "name": "Extended Auto Warranty",
+  "description": "Independent consumer guide to extended car warranty coverage, costs, top car warranty companies including Fidelity Car Warranty, and used car protection plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
